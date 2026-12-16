@@ -1,0 +1,108 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #fff7f0;
+    color: #40352f;
+}
+
+header, footer {
+    background-color: #e8c7c3;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #f1dcd5;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #40352f;
+    text-decoration: none;
+    margin: 15px;
+    transition: color 0.3s;
+}
+
+
+nav a:hover {
+    color: #b05c73;
+}
+
+nav a:active {
+    color: red;
+}
+
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 15px;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+section:hover {
+    transform: translateY(-5px);
+}
+
+
+h2::before {
+    content: "✿ ";
+    color: #b05c73;
+}
+
+h2::after {
+    content: " ✨";
+}
+
+button {
+    background-color: #e8c7c3;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.3s, background-color 0.3s;
+}
+
+button:hover {
+    background-color: #d99ca8;
+    transform: scale(1.1);
+}
+
+
+button:active {
+    transform: scale(0.95);
+}
+
+.animated-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    animation: fadeIn 2s ease-in;
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
